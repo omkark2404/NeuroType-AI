@@ -1,21 +1,20 @@
-# NeuroType AI — Cognitive Typing Intelligence Engine
-> **v1.1.0 — A real-time cognitive behavior modeling system for human-computer interaction.**
+# NeuroType AI — typing-behaviour prototype
+
+> A portfolio prototype (v1.1.0) that estimates fatigue/error signals from typing rhythm with a small hand-tuned sigmoid model and online weight updates. It is an experiment in adaptive interfaces, not a validated cognitive or medical measurement tool.
 
 ---
 
 ##  What This Is
 
-NeuroType AI is **not** a typing app.
+NeuroType AI is a typing interface with an adaptive layer: it extracts
+features from the keystroke stream (interval variance, hold time, error
+rate, burst speed), feeds them into a small sigmoid model, and adjusts
+exercise difficulty from the resulting fatigue/error estimates. Model
+weights update online with gradient descent during a session.
 
-It is a **system-level AI product** — a real-time inference engine that models human cognitive state from typing behavior, predicts fatigue and error probability, dynamically adapts difficulty, and **learns from every session** using online gradient descent.
-
-**Resume keywords this project unlocks:**
-- Cognitive Modeling
-- Real-time Inference System
-- Online Learning / Adaptive ML
-- Behavior Prediction Engine
-- Adaptive Systems
-- Human-Computer Interaction AI
+The fatigue/error outputs are heuristic estimates from hand-tuned weights —
+they have not been validated against labelled cognitive-state data, so treat
+them as a demonstration of the adaptive loop, not as measurements.
 
 ---
 
@@ -59,7 +58,7 @@ Client (keystroke stream)
 
 ---
 
-##Run the tests against a live server:
+## Run the tests against a live server:
 ```bash
 cd backend
 python test_api.py

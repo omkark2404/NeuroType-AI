@@ -5,6 +5,7 @@ Centralizes all environment variables, ML model weights, thresholds, and app set
 
 import logging
 import os
+import secrets
 
 
 class Settings:
@@ -20,7 +21,10 @@ class Settings:
     SQLITE_PATH: str = os.getenv("SQLITE_PATH", "neurotype.db")
 
     # ── JWT Auth ──────────────────────────────────────────────────────────────
-    SECRET_KEY: str = os.getenv("SECRET_KEY", "neurotype-secret-change-in-production")
+    # Set SECRET_KEY in the environment for any deployment. If unset, an
+    # ephemeral development key is generated (tokens stop working on restart)
+    # instead of falling back to a known, committed default.
+    SECRET_KEY: str = os.getenv("SECRET_KEY") or secrets.token_hex(32)
     ALGORITHM: str = "HS256"
     TOKEN_TTL_MINUTES: int = int(os.getenv("TOKEN_TTL_MINUTES", "1440"))   # 24 hours
 
