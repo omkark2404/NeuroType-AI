@@ -68,7 +68,7 @@ python test_api.py
 
 - **`backend/app.py`**: FastAPI entrypoint and API routes
 - **`backend/services/ml_model.py`**: The core sigmoid brain model and gradient descent learning algorithms
-- **`backend/services/feature_extractor.py`**: Translates raw keystrokes into statistical inputs
+- **`backend/utils/feature_extractor.py`**: Translates raw keystrokes into statistical inputs
 - **`backend/models/storage.py`**: SQLite database interface configured with WAL journaling for high concurrency
 - **`frontend/`**: HTML/CSS/JS for the glassmorphic frontend UI, completely decoupled from the backend.
 - **`render.yaml` & `vercel.json`**: Cloud deployment configurations
