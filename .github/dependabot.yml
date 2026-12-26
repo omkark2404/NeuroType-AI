@@ -4,7 +4,15 @@ updates:
     directory: /backend
     schedule:
       interval: monthly
+    ignore:
+      # Major upgrades are reviewed manually; automatic major PRs create noise and failing previews.
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: monthly
+    ignore:
+      # Major upgrades are reviewed manually; automatic major PRs create noise and failing previews.
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
