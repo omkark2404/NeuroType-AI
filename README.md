@@ -1,5 +1,7 @@
 # NeuroType AI — typing-behaviour prototype
 
+[![CI](https://github.com/omkark2404/NeuroType-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/omkark2404/NeuroType-AI/actions/workflows/ci.yml)
+
 > A portfolio prototype (v1.1.0) that estimates fatigue/error signals from typing rhythm with a small hand-tuned sigmoid model and online weight updates. It is an experiment in adaptive interfaces, not a validated cognitive or medical measurement tool.
 
 ---
