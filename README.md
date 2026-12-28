@@ -360,3 +360,7 @@ NeuroType AI/          (17 files — well under 20)
 ---
 
 *NeuroType AI v1.1.0 — Built to model cognition, not just keystrokes.*
+
+## License
+
+MIT — see [LICENSE](LICENSE).
